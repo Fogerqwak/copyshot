@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300"><style>.s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
-.box{stroke-dasharray:800;stroke-dashoffset:800;animation:draw 1s .4s cubic-bezier(.4,0,.2,1) forwards} @keyframes draw{to{stroke-dashoffset:0}}
-.fill{opacity:0;animation:show .3s 1.3s forwards} .pill{opacity:0;animation:rise .4s 1.5s cubic-bezier(.2,.9,.2,1) forwards}
-@keyframes show{to{opacity:1}} @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.box{stroke-dashoffset:0}.fill,.pill{opacity:1}}</style>
+.a1,.a2,.a3,.a4{opacity:0;animation:rise .45s cubic-bezier(.2,.9,.2,1) forwards}
+.a1{animation-delay:.3s} .a2{animation-delay:.8s} .a3{animation-delay:1.3s} .a4{animation-delay:1.8s}
+.box{stroke-dasharray:800;stroke-dashoffset:800;animation:draw 1s .4s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}} @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.box{stroke-dashoffset:0}.a1,.a2,.a3,.a4{opacity:1}}</style>
 <rect width="1200" height="300" rx="16" fill="#0d1117"/>
-<text x="72" y="122" class="s" font-size="52" font-weight="700" fill="#f0f3f6" letter-spacing="-1">copyshot</text>
-<text x="72" y="172" class="s" font-size="22" fill="#9198a1">Draw a box on your GNOME screen.</text>
-<text x="72" y="204" class="s" font-size="22" fill="#9198a1">The text is already in your clipboard.</text>
-<g transform="translate(660 50)">
-<rect width="480" height="200" rx="12" fill="#161b22" stroke="#30363d"/>
+<text x="72" y="82" class="m" font-size="13" fill="#7d8590" letter-spacing="2">OPEN SOURCE / GNOME</text>
+<text x="70" y="136" class="s" font-size="52" fill="#f0f3f6" font-weight="700" letter-spacing="-1">copyshot</text>
+<text x="72" y="178" class="s" font-size="19" fill="#9198a1" >Draw a box on your GNOME screen.</text>
+<text x="72" y="206" class="s" font-size="19" fill="#9198a1" >The text is already in your clipboard.</text>
+<text x="72" y="252" class="m" font-size="13" fill="#7d8590" >python · tesseract · claude code</text>
+<g transform="translate(680 50)"><rect width="460" height="200" rx="12" fill="#161b22" stroke="#30363d"/>
+
 <rect x="28" y="30" width="260" height="9" rx="4.5" fill="#21262d"/><rect x="28" y="50" width="360" height="9" rx="4.5" fill="#21262d"/>
-<text x="34" y="92" class="m" font-size="15" fill="#e6edf3">Setup guide is here:</text>
-<text x="34" y="114" class="m" font-size="15" fill="#e6edf3">https://example.com/setup</text>
-<rect class="fill" x="24" y="74" width="276" height="50" rx="4" fill="#4493f8" fill-opacity=".10"/>
+<text x="34" y="92" class="m" font-size="15" fill="#e6edf3" >Setup guide is here:</text><text x="34" y="114" class="m" font-size="15" fill="#e6edf3" >https://example.com/setup</text>
+<rect class="a3" x="24" y="74" width="276" height="50" rx="4" fill="#4493f8" fill-opacity=".10"/>
 <rect class="box" x="24" y="74" width="276" height="50" rx="4" fill="none" stroke="#4493f8" stroke-width="2"/>
-<g class="pill" transform="translate(24 136)"><rect width="300" height="36" rx="10" fill="#f0f3f6"/>
-<text x="14" y="23" class="s" font-size="13" font-weight="600" fill="#0d1117">✓ Copied</text>
-<text x="96" y="23" class="s" font-size="13" fill="#59636e">Open</text>
-<text x="146" y="23" class="s" font-size="13" fill="#59636e">Translate</text>
-<text x="222" y="23" class="s" font-size="13" fill="#59636e">Ask AI</text></g></g></svg>
+<g class="a4" transform="translate(24 138)"><rect width="300" height="36" rx="10" fill="#f0f3f6"/>
+<text x="14" y="23" class="s" font-size="13" fill="#0d1117" font-weight="600">✓ Copied</text>
+<text x="96" y="23" class="s" font-size="13" fill="#59636e" >Open</text><text x="146" y="23" class="s" font-size="13" fill="#59636e" >Translate</text><text x="222" y="23" class="s" font-size="13" fill="#59636e" >Ask AI</text></g></g></svg>
